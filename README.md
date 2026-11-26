@@ -51,10 +51,9 @@ The analysis explores City Hotel and Resort Hotel bookings from 2017 to 2019 usi
 ```text
 Hotel-Booking-Analysis/
 │
-├── Dataset\
-          Hotel-Booking-Analysis
+├── Hotel_Booking_Project.ipynb
 ├── README.md
-└── Hotel_Booking_Analysis.ipynb
+└── Hotel_Bookings_Data.csv
 ```
 
 ## ▶️ How to Run the Project
